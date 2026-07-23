@@ -1,0 +1,111 @@
+
+<!doctype html>
+<link>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <title>TV raspored</title>
+  <meta name="description" content="Ultimativni raspored za vaše najdraže TV programe">
+  <meta name="author" content="A1">
+  <meta name="viewport" content="width=device-width,initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+  <link rel="Shortcut icon" href='images/favicon.ico' type="image/x-icon" />
+
+  <!-- For iPhone with high-resolution Retina display: -->
+  <link rel="apple-touch-icon-precomposed" sizes="114x114" href='images/apple-touch-icon-114x114-precomposed.png'>
+  <!-- For first- and second-generation iPad: -->
+  <link rel="apple-touch-icon-precomposed" sizes="72x72" href='images/apple-touch-icon-72x72-precomposed.png'>
+  <!-- For non-Retina iPhone, iPod Touch, and Android 2.1+ devices: -->
+  <link rel="apple-touch-icon-precomposed" href='images/apple-touch-icon-precomposed.png'>
+  <script>
+    window.apiUri = "https://www.a1.hr/"  // 'https://www.a1.hr/'
+  </script>
+  <script src="raspored.js"></script>
+  <link rel="stylesheet" type="text/css" href="raspored.css" />
+</head>
+
+<body>
+
+<div class="raspored-container">
+  <div id="container">
+    <div id="main" role="main">
+
+
+    <div id="epg">
+      <div class="clearfix other" id="headermenu">
+        <div class="in">
+            <a href="https://www.a1.hr" target="_blank" id="logo">A1</a>
+        </div>
+      </div>
+
+      <div class="movie_info other" style="display: none;">
+        <div class="content">
+
+          <div class="wrapper">
+
+            <a href="#" id="movie-info-close">
+              <svg width="19" height="19" xmlns="http://www.w3.org/2000/svg"><path d="M7.97 9.385L.193 1.607 1.607.192l7.778 7.779L17.163.192l1.414 1.415L10.8 9.385l7.778 7.778-1.414 1.414L9.385 10.8l-7.778 7.778-1.415-1.414 7.779-7.778z" fill="#000" fill-rule="evenodd"></path></svg>
+            </a>
+
+            <div class="left">
+              <div class="image">
+                  <img src="" alt="" />
+              </div>
+              <div class="chanel-logo">
+                <img src="" alt="">
+              </div>
+            </div>
+
+            <div class="entry">
+              <div class="scrollable">
+                <div class="s-content">
+                  <div class="sub_title">&nbsp;</div>
+                  <div class="title">&nbsp;</div>
+                  <div class="time"><span class="start"></span> - <span class="end"></span>, <span class="duration"></span></div>
+                  <div class="actors">Glumci: <span> </span></div>
+                  <div class="directors">Redatelj: <span> </span></div>
+                  <div class="writers">Priča: <span> </span></div>
+                  <div class="desc">&nbsp;</div>
+                </div>
+              </div>
+            </div>
+            </div>
+        </div>
+      </div>
+
+      <div class="filters other"><div class="content">
+        <div class="days"></div>
+
+        <div class="day_times">
+          <a href="#" class="now">Upravo</a><a
+             href="#" class="morning">Ujutro</a><a
+             href="#" class="noon">Popodne</a><a
+             href="#" class="evening">Navečer</a>
+        </div>
+      </div></div>
+      <div class="timeline-outer other">
+        <div class="current_date">&nbsp;</div>
+        <div class="timeline">
+          <div class="scroll_drag"><div class="content"></div></div>
+        </div>
+        <div class="shadow"></div>
+      </div>
+      <div class="channels"><div class="scroll_drag"><div class="content"></div></div></div>
+      <div class="entries">
+        <div class="scroll_drag">
+          <div class="content"></div>
+          <div class="extra"></div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+  <script>
+    window.exports = {};
+  </script>
+</div>
+
+</body>
+</html>
+
